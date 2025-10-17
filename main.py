@@ -78,7 +78,7 @@ def result():
         if answer in counts:
             counts[answer] += 1
 
-    skin_type = max(counts, key=counts.get)
+    skin_type = max(counts, key=lambda x: counts[x])
 
     redirect_map = {
         'A': 'dry.html',

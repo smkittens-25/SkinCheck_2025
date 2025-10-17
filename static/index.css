@@ -1,0 +1,89 @@
+
+
+  </body>
+body,html{
+  height: 100%;
+  margin: 0%;
+  wdith: 100%;
+  font-family: "Georgia", sans-serif;
+}
+
+.login-page{
+  background: #b9e4b9;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  font-family: "Georgia", sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: up;
+  height: 100vh;
+
+
+
+}
+
+
+
+
+
+.content{
+  padding: 20px;
+}
+
+.form-container{
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+  width: 400px;
+  height: 480px;
+  max-width: 90%;
+  text-align: center;
+
+}
+
+.title{
+  margin-bottom: 10px;
+  color: green;
+}
+
+.subtitle{
+  color: #555;
+  margin-bottom: 80px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="email"]{
+  wdith: 100%;
+  padding: 15px;
+  margin-bottom: 50px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-sizing: 16px;
+  text-align: left;
+
+}
+
+.login-form button{
+  width: 100%;
+  padding: 14px;
+  background-color:#b9e4b9;
+  color: black;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+
+}
+
+
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="{{ url_for('static', filename='welcome.css') }}">
+<title>Welcome</title>
+</head>
+<body>
+
+<header>
+
+  <div class="title">
+     <h2> Skin Check </h2>
+     </div>
+<nav>
+<ul>
+<li><a href="{{ url_for('index') }}">Login</a></li>
+<li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+<li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+<li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+</ul>
+</nav>
+</header>
+    {% if name and email %}
+    <h3> Welcome, {{name}}! Please select your skin type. </h3>
+    {% endif %}
+
+    <main>
+      <section class="skin-types">
+          <a href="{{ url_for('oily') }}" class="box">
+          <h2>Oily Skin</h2>
+          <p>Oily</p>
+          </a>
+
+        <a href="{{ url_for('dry')  }}" class="box">
+          <h2>Dry Skin</h2>
+          <p>Dry</p>
+          </a>
+
+        <a href="{{ url_for('combination')  }}" class="box">
+          <h2>Combination Skin</h2>
+          <p>Combination</p>
+          </a>
+
+        <a href="{{ url_for('sensitive')  }}" class="box">
+          <h2>Sensitive Skin</h2>
+          <p>Sensitive</p>
+          </a>
+
+        <a href="{{ url_for('skinsurvey')  }}" class="box">
+          <h2>Skin Survey</h2>
+          <p>Skin Survey</p>
+          </a>
+
+        <a href="{{ url_for('skinsurvey')  }}" class="box">
+          <h2>Educational Resources</h2>
+          <p>Educational Resources</p>
+          </a>
+      </section>
+    </main>
+
+
+
+  </body>
+</html>

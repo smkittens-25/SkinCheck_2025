@@ -58,39 +58,3 @@ def ed():
 def submit():
     return render_template('submit.html')
 
-@app.route('/result', methods=['POST'])
-def result():
-    answers = [
-        request.form.get('q1'),
-        request.form.get('q2'),
-        request.form.get('q3'),
-        request.form.get('q4')
-    ]
-
-    counts = {
-        'A': 0,
-        'B': 0,
-        'C': 0,
-        'D': 0
-    }
-
-    for answer in answers:
-        if answer in counts:
-            counts[answer] += 1
-
-    skin_type = max(counts, key=lambda x: counts[x])
-
-    redirect_map = {
-        'A': 'dry.html',
-        'B': 'sensitive.html',
-        'C': 'combination.html',
-        'D': 'oily.html'
-    }
-
-    result_page = redirect_map.get(skin_type, 'sensitive.html')
-
-    return redirect(url_for('static', filename=result_page))
-
-
-if __name__ == '__main__':
-    app.run(debug=True, host='0.0.0.0', port=5000)

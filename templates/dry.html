@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dry Skin Care Guide</title>
+<title>Oily Skin Care Guide</title>
 <link rel="stylesheet" href="{{ url_for('static', filename='oily.css') }}">
 </head>
 
@@ -11,81 +11,137 @@
 
   <body>
 
-    <header class="head">
-      <div>
-        <h2> Skin Check </h2>
-      </div>
-      <nav>
-        <a href="#"">Login</a>
+    <header>
+       <div class="title">
+         <h2> Skin Check </h2>
+         </div>
 
-        <a href="#">Home</a>
-      </nav>
-    </header>
 
+        <nav>
+        <ul>
+        
+          <li><a href="{{ url_for('welcome') }}">Home</a></li>
+        <li><a href="{{ url_for('combination') }}">Combination Skin</a></li>
+          <li><a href="{{ url_for('sensitive') }}">Sensitive Skin</a></li>
+        <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+        <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+           <li><a href="{{ url_for('ed') }}">Resources</a></li>
+        </ul>
+        </nav>
+        </header>
 
 
 <section class="hero">
-<h1>Dry Skin <span>Care Guide</span></h1>
-<p>Info.</p>
+<h1>Dry <span>Skin Care Guide</span></h1>
+
 
 </section>
 
 
 <section class="understanding">
 <h2>  Understanding Your Dry Skin</h2>
-<p>Info</p>
-<ul>
-<li>Dry skin, also known as xerosis, is a common condition that occurs when the skin loses too much moisture and its natural oils. It can affect people of all ages.
 
-.</li>
-<li>Symptoms often include a feeling of tightness, roughness, flaking, or scaling. In more severe cases, the skin can crack, itch, and even bleed.
+<ul>
+<li> Produces less sebum, leading to tightness, flakiness, dullness, rough texture, and is more prone to fine lines and irritation.
+</li>
+<li>One of the earliest and most common sensations is tightness, especially after cleansing or exposure to water. The loss of moisture reduces the skin’s elasticity and suppleness, making movements stretch the skin uncomfortably.
+
 
 </li>
-<li> Causes can range from environmental factors like cold, dry weather and hot showers to lifestyle habits such as using harsh soaps. It can also be related to aging or certain medical conditions.</li>
+<li> mMdically known as xerosis or xeroderma, is a common dermatological condition marked by an insufficient amount of water in the skin’s outermost layer, the stratum corneum.​
+.</li>
 </ul>
 </section>
 
 
 <section class="routine">
-<h2>Your Daily Dry Skin Routine</h2>
-<p>Routine info</p>
+<h2>Your Daily Oily Skin Routine</h2>
+
 <div class="steps">
 <div class="step">
 <h3>Step #1</h3>
-<p>Cleanser <br><strong></strong></p>
+  <h3>Cleanser</h3>
+<p> La Roche-Posay Effaclar Purifying Foaming Gel Cleanser: This cleanser effectively removes excess oil and impurities while maintaining a matte finish. It is reduces shine and is safe for sensitive skin. </p>
+
+  <p>
+  CeraVe Foaming Facial Cleanser: This gel-based cleanser that contains niacinamide, hyaluronic acid, and ceramides to deeply cleanse and remove excess oil without disrupting the skin barrier. It is fragrance-free and paraben-free.</p>
+
+    <p>  EltaMD Oil-in-Gel Cleanser: This product effectively cleanses without stripping, hydrates without adding excess oil, and prepares the skin for optimal absorption of nighttime treatments.</p>
+
+      <p> ANUA Heartleaf Quercetinol Pore Deep Cleansing Foam: This BHA gel cleanser thoroughly cleans pores and gently exfoliates oily and combination skin prone to breakouts. 
+
+  Paula's Choice SKIN BALANCING Oil-Reducing Cleanser with Aloe: This face wash is designed for oily skin and large pores.
+ <br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #2</h3>
-<p>Moisturizer<br><strong></strong></p>
+  <h3> Toner</h3>
+<p>Paula's Choice Skin Balancing Pore-Reducing Toner: This toner helps balance oil production, minimize pores, and improve skin texture. It is effective for minimizing large pores, controlling oil and shine, and is suitable for acne-prone skin.
+
+  The Ordinary Glycolic Acid 7% Exfoliating and Brightening Daily Toner: This toner helps exfoliate and brighten the skin.
+
+  Thayers Alcohol-Free Witch Hazel Facial Toner: This toner helps remove impurities while hydrating and soothing the skin with witch hazel and aloe vera, and helps visibly minimize the appearance of pores.
+
+  Good Molecules Niacinamide Brightening Toner: This toner contains niacinamide, vitamin C, and arbutin for even tone and enlarged pores.<br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #3</h3>
-<p>Protect<br><strong></strong></p>
+  <h3>Serums and Treatment </h3>
+<p> Serums with Zinc, Niacinamide, or Salicylic Acid: These ingredients help manage oil production, minimize pores, and prevent breakouts.
+
+  Allies of Skin Prebiotics Niacinamide Pore Refining Booster: This serum combines niacinamide with prebiotics to regulate sebum production, minimize pores, and improve skin texture.
+
+  Paula's Choice SKIN PERFECTING 2% BHA Liquid Exfoliant: This leave-on exfoliant with 2% salicylic acid and green tea is clinically proven to unclog pores and control oil for clearer skin within one week. It is effective for blackheads, enlarged pores, wrinkles, and fine lines.
+
+  La Roche-Posay Effaclar Adapalene Gel 0.1% Retinoid Acne Treatment: This retinoid effectively targets acne, regulates oil production, and improves skin texture without clogging pores or causing irritation.
+
+  The Ordinary Niacinamide 10% + Zinc 1% Serum for Oily Skin: This serum helps control excess oil, reduce blemishes, redness, and hyperpigmentation.<br><strong></strong></p>
 </div>
+<div class="step">
+<h3>Step #4</h3>
+  <h3> Moisturize</h3>
+<p> Skincare CLEAR CELL Mattifying Moisturizer for Oily Skin: This moisturizer provides mattifying properties to control shine and delivers essential hydration without clogging pores, with salicylic acid to clarify pores and prevent breakouts.
 
-<section class="recomendations">
-<h2> Products for Dry Skin</h2>
-<p>Info</p>
+  CeraVe Oil Control Moisturizing Gel-Cream: This gel-cream hydrates and helps absorb excess oil for a balanced complexion. It is non-comedogenic, fragrance-free, and oil-free.
 
-<div class="product-list">
-<div class="product">
-  <img src="static/drycleanse.jpg" alt="cleanser"width="100" height="100"/>
+  CeraVe PM Facial Moisturizing Lotion: This lightweight, oil-free formula helps to hydrate, calm, and soothe skin while you sleep, and is non-comedogenic.
 
-<p>La Roche-Posay Toleriane Hydrating Gentle Face Cleanser</p>
-</div>
+  First Aid Beauty Ultra Repair Oil-Control Moisturizer: This weightless hydrating mattifying cream helps minimize pores for all-day shine-free skin. It is alcohol-free and oil-free, and safe for sensitive skin.
 
-  <div class="product">
-    <img src="static/drymoisturize.jpg"
-alt="moisturizer"width="100" height="100"/>
-<p>Cerave Moisturizing Cream</p>
-</div>
-  <div class="product">
-    <img src="static/drysunscreen.jpg"
-alt="protect"width="100" height="100"/>
-<p>Hero Cosmetics Force Shield Superlight Sunscreen Broad Spectrum SPF 30</p>
+  La Roche-Posay Toleriane Double Repair Matte Face Moisturizer: This daily moisturizer is designed for oily skin with ceramides and niacinamide, providing an oil-free and non-comedogenic formula.
+<br><strong></strong></p>
 </div>
 </div>
 </section>
 
-</body>
-</html>
+    <section class="recomendations">
+    <h2> Products for Dry Skin</h2>
+
+
+    <div class="product-list">
+    <div class="product">
+
+
+    <p>Cetaphil Hydrating Foaming Cream Cleanser</p>
+    </div>
+
+
+      <div class="product">
+
+    <p>Drunk Elephant B-Hydra Intensive Hydration Serum</p>
+    </div>
+      <div class="product">
+
+
+    <p>The Ordinary Hyaluronic Acid 2% + B5 Hydrating Serum</p>
+    </div>
+      <div class="product">
+
+
+    <p>COSRX Snail Mucin 96% Power Repairing Essence</p>
+    </div>
+    </div>
+    </section>
+
+    </body>
+    </html>

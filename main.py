@@ -21,14 +21,7 @@ def welcome():
 
     return render_template('welcome.html', name=name, email=email)
 
-@app.route("/find", methods=["GET", "POST"])
-def find_dermatologist():
-    results = None
-    if request.method == "POST":
-        location = request.form.get("location")
 
-        results = [{"name": "Test Dermatology Clinic", "address": f"Near {location}"}]
-    return render_template("find.html", results=results)
 
 @app.route('/oily')
 def oily():
@@ -57,6 +50,20 @@ def ed():
 @app.route('/submit')
 def submit():
     return render_template('submit.html')
+
+@app.route('/tracker')
+def tracker():
+    return render_template('tracker.html')
+
+@app.route('/result')
+def result():
+        return render_template('result.html')
+
+@app.route('/tracktwo')
+def tracktwo():
+        return render_template('tracktwo.html')
+
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)

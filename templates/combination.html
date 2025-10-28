@@ -1,65 +1,126 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Combination Skin Care Guide</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='combination.css') }}">
+<title>Oily Skin Care Guide</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='oily.css') }}">
 </head>
-<body>
 
-  <header class="head">
-    <div>
-      <h2> Skin Check </h2>
-    </div>
-    <nav>
-      <a href="#"">Login</a>
 
-      <a href="#">Home</a>
-    </nav>
-  </header>
+
+  <body>
+
+    <header>
+       <div class="title">
+         <h2> Skin Check </h2>
+         </div>
+
+
+        <nav>
+        <ul>
+       
+          <li><a href="{{ url_for('welcome') }}">Home</a></li>
+        <li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+        <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+          <li><a href="{{ url_for('sensitive') }}">Sensitive Skin</a></li>
+        <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+           <li><a href="{{ url_for('ed') }}">Resources</a></li>
+        </ul>
+        </nav>
+        </header>
 
 
 <section class="hero">
-<h1>Combination Skin <span>Care Guide</span></h1>
-<p>Info.</p>
+<h1>Combination <span> Skin Care Guide</span></h1>
+
 
 </section>
 
 
 <section class="understanding">
 <h2>  Understanding Your Combination Skin</h2>
-<p>Info</p>
+
 <ul>
-<li> Combination skin features both oily and dry areas, typically with an oily T-zone (forehead, nose, and chin) and drier cheeks.</li>
-<li>This skin type is often prone to breakouts, as excess oil can clog pores and lead to the formation of acne, blackheads, and whiteheads.
+<li> The condition of combination skin is not static; it can fluctuate significantly based on various factors. Hormonal changes, such as those occurring during puberty, menstruation, or pregnancy, can influence sebum production and alter the balance between oily and dry areas. Lifestyle factors, including stress, diet, and medication, also play a role. 
 
 </li>
-<li> A good skincare routine for oily skin typically includes using a gentle, foaming cleanser, a lightweight moisturizer, and oil-free, non-comedogenic products to help manage shine and prevent clogged pores.</li>
+<li> Managing combination skin requires a delicate balance. Products designed for oily skin can further dehydrate the dry areas, leading to tightness and irritation. Conversely, products formulated for dry skin can clog pores and exacerbate oiliness in the T-zone, potentially leading to more breakouts. Therefore, a strategic skincare routine often involves multi-masking, where different masks are applied to different areas, or layering lightweight, non-comedogenic hydrators over the T-zone while using richer emollients on drier areas. The goal is to nourish each part of the face appropriately without compromising the other, promoting overall skin health and balance.
+</li>
+
+  <li>Individuals with combination skin experience a dynamic interplay of oiliness and dryness, often influenced by a range of internal and external factors.
+</li>
 </ul>
 </section>
 
 
 <section class="routine">
 <h2>Your Daily Combination Skin Routine</h2>
-<p>Routine info</p>
+
 <div class="steps">
 <div class="step">
 <h3>Step #1</h3>
-<p>Cleanser <br><strong></strong></p>
+  <h3>Cleanser</h3>
+<p> Gentle, sulfate-free cleansers are essential for combination skin to remove impurities without stripping the skin's natural oils, as over-stripping can lead to increased oil production.
+ </p>
+
+  <p>
+  Laurel Skin Deep Clarity Oil Cleanser: This cleanser uses sesame, safflower, and sunflower oils for deep cleaning, gently removing impurities without irritation or causing excess oil. It is non-comedogenic, meaning it won't clog pores.
+</p>
+
+    
+
+      <p> ANUA Heartleaf Quercetinol Pore Deep Cleansing Foam: This BHA gel cleanser thoroughly cleans pores and gently exfoliates oily and combination skin prone to breakouts. 
+
+  Paula's Choice SKIN BALANCING Oil-Reducing Cleanser with Aloe: This face wash is designed for oily skin and large pores.
+ <br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #2</h3>
-<p>Serum<br><strong></strong></p>
+  <h3> Toner</h3>
+<p>Toners for combination skin should balance pH levels and remove residual oil without over-drying the skin. Alcohol-free options with hydrating and soothing ingredients are recommended.
+
+
+  The Ordinary Glycolic Acid 7% Exfoliating and Brightening Daily Toner: This toner helps exfoliate and brighten the skin.
+
+  Thayers Alcohol-Free Witch Hazel Facial Toner: This toner helps remove impurities while hydrating and soothing the skin with witch hazel and aloe vera, and helps visibly minimize the appearance of pores.
+
+  Good Molecules Niacinamide Brightening Toner: This toner contains niacinamide, vitamin C, and arbutin for even tone and enlarged pores.<br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #3</h3>
-<p>Moisturize<br><strong></strong></p>
+  <h3>Serums and Treatment </h3>
+<p> Serums provide hydration and protection, with hyaluronic acid being a key ingredient for moisture without greasiness. Glow Recipe Avocado Ceramide Redness Relief Serum: This milky serum, made with avocado butter, avocado extract, and ceramides, aims to restore skin health, smooth and moisturize dry areas, and reduce redness. It costs $42.
+
+  Tata Harper Resurfacing AHA + BHA Serum: This serum uses AHAs and BHAs for exfoliation to reveal smoother, brighter skin and also includes Vitamin C for brightening. This product is priced at $92 for 1 fl oz.
+
+  Paula’s Choice Omega+ Complex Serum: Beneficial for combination skin with more dry patches, this lightweight serum contains ceramides, omega fatty acids, and hyaluronic acid to strengthen and repair the skin barrier and replace lost moisture. It costs $37.
+
+<br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #4</h3>
-<p>Protect<br><strong></strong></p>
+  <h3> Moisturize</h3>
+<p> Combination skin often benefits from using two types of moisturizers: a creamy formula for dry areas and a lightweight, water-based one for oily parts.
+
+  CeraVe Moisturizing Cream: This deeply nourishing cream, recognized by the National Eczema Association, contains glycerin, ceramides, and hyaluronic acid to retain moisture and restore the skin barrier.
+
+  Youth to the People Superfood Air-Whip Moisture Cream: This lightweight moisturizer features antioxidant-rich ingredients like kale, spinach, and green tea, along with hyaluronic acid, and vitamins C, E, and K to improve moisture retention, condition, brighten, and protect the skin. It is priced at $48 for 2 fl oz.
+
+<br><strong></strong></p>
+  </div>
+  <div class="step">
+  <h3>Step #5</h3>
+    <h3> Sunscreen</h3>
+  <p> Sun protection is a vital step for all skin types. Lightweight, oil-free formulas with at least SPF 30 are recommended for combination skin.
+
+    cocokind Daily SPF, SPF 32: This vegan and cruelty-free mineral-based sunscreen contains zinc oxide, blue phytoplankton, and microalgae to protect against UVA, UVB, blue light, and pollution. It costs $25 for 1.7 fl oz.
+
+    Ultra Violette Fave Fluid SPF 50+ Skinscreen: This featherweight, milky lotion offers broad-spectrum protection.
+
+    La Roche-Posay Anthelios Ultra Light Fluid Face Sunscreen: Another lightweight option for sun protection.
+
+  <br><strong></strong></p>
 </div>
 </div>
 </section>
@@ -67,30 +128,36 @@
 
 <section class="recomendations">
 <h2> Products for Combination Skin</h2>
-<p>Info</p>
+
 
 <div class="product-list">
 <div class="product">
-  <img src="static/combocleanse.jpg" alt="cleanser"width="100" height="100"/>
 
-<p>Neutrogena Hydro Boost Hydrating Cleansing Gel</p>
+
+<p>Hyaluronic Acid</p>
 </div>
 
 
   <div class="product">
-    <img src="static/comboserum.jpg"
-alt="Serum"width="100" height="100"/>
-<p>The Ordinary Hyaluronic Acid 2% + B5</p>
+
+<p>Salicylic Acid</p>
 </div>
   <div class="product">
-    <img src="static/combomoisturize.jpg"
-alt="Moisturize"width="100" height="100"/>
 
-<p>Neutrogena Hydro Boost Water Gel</p>
+
+<p>Niacinamide (Vitamin B3)</p>
 </div>
   <div class="product">
-    <img src="static/protect.jpg"
-  alt="Protect"width="100" height="100"/>
 
-  <p>La Roche-Posay Anthelios Clear Skin Dry Touch Sunscreen SPF 60</p>
+
+<p>Retinoids (Retinol)</p>
+
+
+
+  
   </div>
+</div>
+</section>
+
+</body>
+</html>

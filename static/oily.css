@@ -1,5 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap');
+
+@font-face {
+    font-family: 'bcs_benwoodregular';
+    src: url('fonts/bcsbenwood-xwwk-webfont.woff2') format('woff2'),
+        url('fonts/bcsbenwood-xwwk-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
 body {
-font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+font-family: 'Jost', sans-serif;
 background-color: #f9f9f9;
 color: #333;
 margin: 0;
@@ -9,12 +20,13 @@ line-height: 1.6;
 
 
 header {
-background:#79a07a;
+background:#bfe8c7;
 padding: 20px 0;
-border-bottom: 15px solid #374e38;
+border-bottom: 25px solid #4e7371;
   wdith: 100%;
   margin-left: -60px;
   margin-right: -60px;
+  font-family: 'bcs_benwoodregular';
 
 }
 
@@ -56,7 +68,7 @@ margin: 60px 0;
 .hero {
 text-align: center;
   padding: 60px 0 30px;
-background-color: #e1f5e1;
+background-color: #96bb96;
 border-radius: 12px;
   padding-top: 20px;
 
@@ -78,7 +90,7 @@ margin-top: 10px;
 
 
 .understanding {
-background-color: #d0f5d0;
+background-color: #c1e0de;
 padding: 30px;
 border-radius: 12px;
 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
@@ -137,8 +149,9 @@ box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
 }
 
 .step h3 {
-font-size: 18px;
-color: #b9e4b9;
+font-size: 21px;
+font-weight: 500, bold;
+color:#355a58;
 margin-bottom: 10px;
 }
 
@@ -148,7 +161,7 @@ font-size: 14px;
 
 
 .recomendations {
-background-color: #f5f5f5;
+background-color: #c1e0de;
 padding: 30px;
 border-radius: 12px;
 box-shadow: 0 8px 10px rgba(0, 0, 0, 0.4);

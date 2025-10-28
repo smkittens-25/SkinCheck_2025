@@ -7,21 +7,26 @@
 <title>Welcome</title>
 </head>
 <body>
+  <header>
+     <div class="title">
+       <h2> Skin Check </h2>
+       </div>
 
-<header>
 
-  <div class="title">
-     <h2> Skin Check </h2>
-     </div>
-<nav>
-<ul>
-<li><a href="{{ url_for('index') }}">Login</a></li>
-<li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
-<li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
-<li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
-</ul>
-</nav>
-</header>
+      <nav>
+      <ul>
+      <li><a href="{{ url_for('index') }}">Login</a></li>
+      <li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+      <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+        <li><a href="{{ url_for('sensitive') }}">Sensitive Skin</a></li>
+        <li><a href="{{ url_for('combination') }}">Combination Skin</a></li>
+      <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+         <li><a href="{{ url_for('ed') }}">Resources</a></li>
+      </ul>
+      </nav>
+      </header>
+
+
     {% if name and email %}
     <h3> Welcome, {{name}}! Please select your skin type. </h3>
     {% endif %}
@@ -53,12 +58,20 @@
           <p>Skin Survey</p>
           </a>
 
-        <a href="{{ url_for('skinsurvey')  }}" class="box">
+        <a href="{{ url_for('ed')  }}" class="box">
           <h2>Educational Resources</h2>
           <p>Educational Resources</p>
           </a>
+
+        <a href="{{ url_for('tracker')  }}" class="box">
+          <h2>Routine Tracker</h2>
+          <p>Routine Tracker</p>
+          </a>
       </section>
     </main>
+
+  
+    
 
 
 

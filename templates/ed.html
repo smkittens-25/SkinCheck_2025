@@ -1,47 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Educatinal Recources</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dry Skin Care Guide</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='ed.css') }}">
 </head>
 <body>
-    <header>
-        
-    </header>
+    
+        <header>
+             <div class="title">
+               <h2> Skin Check </h2>
+               </div>
+
+
+              <nav>
+              <ul>
+            
+                <li><a href="{{ url_for('welcome') }}">Home</a></li>
+              <li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+              <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+                  <li><a href="{{ url_for('sensitive') }}">Sensitive Skin</a></li>
+                    <li><a href="{{ url_for('combination') }}">Combination Skin</a></li>
+              <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+             
+              </ul>
+              </nav>
+              </header>
+    
     <main>
-        <div class="ed_1">
+        <div class="ed">
             
-            <h3>recource 1</h3>
-            <p>
-                info.</p>
+            <h3>Importance of Skin Care</h3>
+             <a href="https://www.nm.org/healthbeat/healthy-tips/do-you-really-need-a-skin-care-routine" target="_blank">North Western Medicine Article</a>
+            <br></br>
+            <a href="https://nafcclinics.org/examining-the-importance-of-skincare-what-to-know/" target="_blank"> NAFC Article</a>
+       
+
+        <br></br>
+            <a href=" https://newsinhealth.nih.gov/2015/11/keep-your-skin-healthy" target="_blank"> NIH Health Article</a>
         </div>
-        <div class="ed_2">
+
+       
+        
+        <div class="ed">
             
-            <h3>recource 2</h3>
-            <p>
-                info. </p>
+            <h3>Purchase Products</h3>
+            <a href="https://www.ulta.com/shop/skin-care" target="_blank">Ulta Beauty</a>
+                <br></br>
+                <a href="https://www.sephora.com/shop/skincare" target="_blank"> Sephora</a>
+
+
+            <br></br>
+                <a href=" https://www.amazon.com/Skin-Body-Face-Products/b?ie=UTF8&node=11060451" target="_blank"> Amazon</a>
+            
         </div>
-        <div class="ed_3">
+        <div class="ed">
            
-            <h3>recource 3</h3>
-            <p>
-            info.</p>
-        </div>
-        <div class="ed_4">
+            <h3>Tutorials</h3>
+            <a href="https://www.youtube.com/watch?v=APC16_cpYyk&t=120s" target="_blank">Skin Care Basics</a>
+                <br></br>
+                <a href="https://www.youtube.com/watch?v=eEanU3wxMV4" target="_blank"> Building Skin Care from Dermatologist</a>
+
+
+            <br></br>
+                <a href=" https://www.youtube.com/watch?v=rLvG41LJ5sE" target="_blank"> Sensitive Skin routine Tutorial</a>
+
+            <br></br>
+            <a href=" https://www.amazon.com/Skin-Body-Face-Products/b?ie=UTF8&node=11060451" target="_blank"> Application methods</a>
+
+
+            <br></br>
+                <a href="https://www.youtube.com/watch?v=lUw2SKu3Q-k" target="_blank">Dry Skin Tutorial</a>
+                    <br></br>
+                    <a href="https://www.youtube.com/watch?v=y7UyKEb2ZHw" target="_blank"> Normal/Combination Skin type</a>
+
+
+                <br></br>
+                    <a href=" https://www.youtube.com/watch?v=DjY-01S_dgs" target="_blank"> Oily/Acne Prone Skin Type</a>
             
-            <h3>recource 4</h3>
-            <p>
-                info.</p>
         </div>
-        <div class="ed_5">
-            
-            <h3>recource 5</h3>
-            <p>
-                info.</p>
-        </div>
+        
         
     </main>
 </body>

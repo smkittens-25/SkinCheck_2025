@@ -3,9 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="{{ url_for('static', filename='welcome.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='submit.css') }}">
 <title>Welcome</title>
 </head>
 <body>
+     <header>
+           <div class="title">
+             <h2> Skin Check </h2>
+             </div>
 
-if a=
+
+            <nav>
+            <ul>
+
+              <li><a href="{{ url_for('welcome') }}">Home</a></li>
+            <li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+            <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+               <li><a href="{{ url_for('combination') }}">Combination Skin</a></li>
+            <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+               <li><a href="{{ url_for('ed') }}">Resources</a></li>
+            </ul>
+            </nav>
+            </header>
+
+    <h1>
+        Thank you for logging your skincare routine today!
+    </h1>
+    </body>
+</html>

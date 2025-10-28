@@ -3,93 +3,131 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sensitive Skin Care Guide</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='sensitive.css') }}">
+<title>Oily Skin Care Guide</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='oily.css') }}">
 </head>
 
 
 
   <body>
 
-    <header class="head">
-      <div>
-        <h2> Skin Check </h2>
-      </div>
-      <nav>
-        <a href="#"">Login</a>
+    <header>
+       <div class="title">
+         <h2> Skin Check </h2>
+         </div>
 
-        <a href="#">Home</a>
-      </nav>
-    </header>
 
+        <nav>
+        <ul>
+       
+          <li><a href="{{ url_for('welcome') }}">Home</a></li>
+        <li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+        <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+           <li><a href="{{ url_for('combination') }}">Combination Skin</a></li>
+        <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+           <li><a href="{{ url_for('ed') }}">Resources</a></li>
+        </ul>
+        </nav>
+        </header>
 
 
 <section class="hero">
-<h1>Sensitive Skin <span>Care Guide</span></h1>
-<p>Info.</p>
+<h1>Sensitive <span> Skin Care Guide</span></h1>
+
 
 </section>
 
 
 <section class="understanding">
 <h2>  Understanding Your Sensitive Skin</h2>
-<p>Info</p>
-<ul> 
-<li> Sensitive skin is more prone to irritation and is often characterized by uncomfortable sensations like stinging or burning. This sensitivity can also show up as visible signs such as redness, rashes, or dryness.
 
-.</li>
-<li>This condition often stems from a weakened skin barrier, which allows irritants to penetrate more easily. To manage it, people should use gentle, fragrance-free products and avoid harsh exfoliants. The goal is to strengthen the skin's natural protective barrier
+<ul>
+<li> Easily irritated, prone to redness, itching, or burning, often reacting to skincare products or environmental factors; may coexist with other skin types.
+
 
 </li>
-<li> A good skincare routine for oily skin typically includes using a gentle, foaming cleanser, a lightweight moisturizer, and oil-free, non-comedogenic products to help manage shine and prevent clogged pores.</li>
+<li> Individuals with sensitive skin often describe a sharp, prickling, or hot sensation on the skin, which can occur immediately or shortly after exposure to triggers like certain cosmetic ingredients, soaps, or environmental elements such as cold wind or sun. The intensity can range from mild discomfort to severe, localized pain.
+</li>
 </ul>
 </section>
 
 
 <section class="routine">
 <h2>Your Daily Sensitive Skin Routine</h2>
-<p>Routine info</p>
+
 <div class="steps">
 <div class="step">
 <h3>Step #1</h3>
-<p>Cleanser <br><strong></strong></p>
+  <h3>Cleanser</h3>
+<p> Gentle, hydrating cleansers are essential, as harsh foaming agents can strip natural oils and disrupt the skin barrier.
+
+  CeraVe Hydrating Cream-to-Foam Cleanser: This cleanser, developed with dermatologists, has a unique one-step formula with three essential ceramides (1, 3, 6-II) that gently cleanses, thoroughly removes oil and makeup, and hydrates the skin barrier. It is fragrance-free and designed to effectively cleanse without stripping the skin of its natural moisture. The key ingredients include ceramides, hyaluronic acid, and amino acids.
+
+  La Roche-Posay Toleriane Dermo Cleanser: This creamy cleanser with a lightweight lotion texture is recommended for its gentleness and effectiveness. Its ingredients include water, ethylhexyl palmitate, glycerin, dipropylene glycol, carbomer, sodium hydroxide, caprylyl glycol, and ethylhexylglycerin. Glycerin is a natural moisturizer that helps keep skin lipids healthy and protects against irritation.
+
+  Eucerin Complete Repair Cream: This cream contains Urea and Ceramides to offer immediate dry skin relief that lasts for 48 hours, promoting smooth and healthy-looking skin. Eucerin has developed skincare products specifically to relieve dryness and itching while supporting the skin in rebuilding its natural barrier.
+
+ <br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #2</h3>
-<p>Moisturizer<br><strong></strong></p>
+  <h3> Creams and Serums</h3>
+<p>Moira Cosmetics Cica Skincure Cream: Formulated with cica and centella asiatica, this cream calms redness, soothes irritation, and strengthens the skin barrier.
+
+  ESW Beauty Sensitive Soothers (Sheet Masks): These masks contain oat milk, known for soothing irritation and targeting inflammation to reduce redness.
+
+  Avène Cicalfate+ Restorative Protective Cream: This soothing barrier healer contains mineral water, zinc oxide, zinc sulfate, and copper sulfate, helping to heal skin, and is priced at $28.
+
+  Origins Mega-Mushroom Relief & Resilience Advanced Face Serum: This serum features Reishi Mushroom to visibly calm redness and irritation and improve skin texture.
+
+  Dr. Jart+ Cicapair™ Tiger Grass Cream: A soft cream that moisturizes and soothes dry, sensitive skin while calming redness and irritation.
+<br><strong></strong></p>
 </div>
 <div class="step">
 <h3>Step #3</h3>
-<p>Protect<br><strong></strong></p>
+  <h3>Moisturizer </h3>
+<p> Rich, emollient moisturizers create a barrier to prevent water loss and should be applied often to prevent dry skin. Creams are generally preferred over lotions for sensitive skin due to their thicker, more hydrating nature.
+
+  CeraVe Moisturizing Cream: This cream is formulated with three essential ceramides (NP, AP, EOP), hyaluronic acid, and petrolatum to effectively hydrate and restore the skin's protective barrier. It is a rich, non-greasy, fast-absorbing moisturizer suitable for normal to dry skin on the face and body. Its MVE Delivery Technology continually releases moisturizing ingredients for 24-hour hydration. It is fragrance-free, allergy-tested, and non-comedogenic, and accepted by the National Eczema Association. This product is also Cradle to Cradle Certified at the silver level.
+
+  Eucerin Complete Repair Cream: This cream contains Urea and Ceramides to offer immediate dry skin relief that lasts for 48 hours, promoting smooth and healthy-looking skin. Eucerin has developed skincare products specifically to relieve dryness and itching while supporting the skin in rebuilding its natural barrier.
+
+  Paula's Choice Resist Barrier Repair Advanced Moisturizer with Ceramides: Priced at $39, this moisturizer contains humectants and lipids to restore the skin barrier, promoting firmer skin with fewer fine lines. The Paula's Choice CALM collection includes soothing emollients and antioxidants for immediate relief of dry and sensitive skin, while also hydrating and reinforcing the skin’s barrier. The CALM Redness Moisturizer specifically contains Sodium Hyaluronate, Hydrolyzed Wheat Protein, Petrolatum, Glycerin, Squalane, Oat Kernel Extract, Ceramides, Whey Protein, Cholesterol, Linolenic Acid, and Linoleic Acid.
+<br><strong></strong></p>
+</div>
+
 </div>
 </section>
 
 
 <section class="recomendations">
-<h2> Products for Sensitive Skin</h2>
+<h2> Products for Oily Skin</h2>
 
 
 <div class="product-list">
 <div class="product">
-  <img src="static/sencleanser.jpg" alt="cleanser"width="100" height="100"/>
 
-<p>Cetaphil Hydrating Foaming Cream Cleanser</p>
+
+<p>Cerave Acne Foaming Cream Cleanser</p>
 </div>
 
 
   <div class="product">
-    <img src="static/senmoisturizer.jpg"
-alt="Moisturizer"width="100" height="100"/>
-<p>Cerave Moisturizing Cream</p>
+
+<p>Paula's Choice Resist Barrier Repair Advanced Moisturizer with Ceramides</p>
 </div>
   <div class="product">
-    <img src="static/sensunscreen.jpg"
-alt="Protect"width="100" height="100"/>
 
-<p>
-EltaMD UV Clear Broad-Spectrum SPF 46
-</p>
+
+<p>The Ordinary Natural Moisturizing Factors + HA</p>
 </div>
+  <div class="product">
+
+
+<p>Hyaluronic Acid</p>
+</div>
+</div>
+</section>
 
 </body>
 </html>

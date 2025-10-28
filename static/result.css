@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap');
+
+@font-face {
+    font-family: 'bcs_benwoodregular';
+    src: url('fonts/bcsbenwood-xwwk-webfont.woff2') format('woff2'),
+        url('fonts/bcsbenwood-xwwk-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Jost', sans-serif;
+background-color: #4e7371;
+margin: 0;
+padding: 0;
+}
+
+
+header {
+background:#bfe8c7;
+padding: 50px 0;
+border-bottom: 15px solid #374e38;
+}
+
+.title{
+  margin-left: 30px;
+  font-family: 'bcs_benwoodregular', sans-serif;
+}
+
+nav ul {
+list-style-type: none;
+display: flex;
+justify-content: center;
+}
+
+nav ul li {
+margin: 0 20px;
+}
+
+nav ul li a {
+color: white;
+text-decoration: underline;
+font-size: 20px;
+}
+
+nav ul li a:hover {
+background-color: #b9e4b9;
+color: black;
+padding: 5px 10px;
+border-radius: 5px;
+}
+
+
+h3 {
+text-align: center;
+font-size: 24px;
+margin-top: 30px;
+color: #222;
+font-family: 'bcs_benwoodregular', sans-serif;
+}
+
+
+.skin-types {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 30px;
+max-width: 1000px;
+margin: 50px auto;
+padding: 0 20px;
+}
+
+.box {
+background-color: #c7e6d4;
+padding: 35px 30px;
+border-radius: 14px;
+text-align: center;
+text-decoration: none;
+color: #222;
+box-shadow: 0 4px 12px rgba(0,0,0,0.09);
+transition: transform 0.2s ease;
+}
+
+.box:hover {
+transform: scale(1.03);
+}
+
+.box h2 {
+font-size: 24px;
+font-weight: 600;
+margin-bottom: 10px;
+font-family: 'bcs_benwoodregular', sans-serif;
+}
+
+ h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: 'bcs_benwoodregular', sans-serif;
+  color: white
+}
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+<title>Welcome</title>
+</head>
+<body>
+
+  <header>
+     <div class="title">
+       <h2> Skin Check </h2>
+       </div>
+
+
+      <nav>
+      <ul>
+ 
+        <li><a href="{{ url_for('welcome') }}">Home</a></li>
+      <li><a href="{{ url_for('dry') }}">Dry Skin</a></li>
+      <li><a href="{{ url_for('oily') }}">Oily Skin</a></li>
+      <li><a href="{{ url_for('skinsurvey') }}">Skin Survey</a></li>
+         <li><a href="{{ url_for('ed') }}">Resources</a></li>
+      </ul>
+      </nav>
+      </header>
+
+    <main>
+      
+       <section class="skin-types">
+        <h1>If you picked mostly A's, then you have sensitive skin.</h1> 
+          <a href="{{ url_for('sensitive') }}" class="box">
+          <h2>Sensitive Skin</h2>
+          <p>Sensitive</p>
+          </a>
+         <h1>If you picked mostly B's, then you have dry skin.</h1>
+        <a href="{{ url_for('dry')  }}" class="box">
+          <h2>Dry Skin</h2>
+          <p>Dry</p>
+          </a>
+         <h1>If you picked mostly C's, then you have combination skin.</h1>
+        <a href="{{ url_for('combination')  }}" class="box">
+          <h2>Combination Skin</h2>
+          <p>Combination</p>
+          </a>
+         <h1>If you picked mostly D's, then you have Oily skin.</h1>
+        <a href="{{ url_for('oily')  }}" class="box">
+          <h2>Oily Skin</h2>
+          <p>Oily</p>
+          </a>
+
+  
+          </a>
+      </section>
+    </main>
+
+
+
+  </body>
+</html>

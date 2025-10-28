@@ -50,7 +50,7 @@ body {
 
 .title{
   margin-bottom: 10px;
-  color: green;
+  color: #4e7371;
 }
 
 .subtitle{
@@ -74,7 +74,7 @@ body {
 .login-form button{
   width: 100%;
   padding: 14px;
-  background-color:#b9e4b9;
+  background-color: #4e7371;
   color: black;
   font-weight: 600;
   border: none;

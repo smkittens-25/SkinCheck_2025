@@ -1,0 +1,90 @@
+body {
+font-family: 'Georgia', sans-serif;
+background-color: #c7d6ca;
+color: #333;
+margin: 0;
+padding: 0 60px;
+line-height: 1.6;
+}
+
+
+header{
+  background-color: #d2f4d2;
+  padding: 20px;
+  display: block;
+  margin-bottom: 20px;
+  wdith: 100%;
+  margin-left: -60px;
+  margin-right: -60px;
+
+}
+
+header {
+background:#bfe8c7;
+padding: 20px 0;
+border-bottom: 25px solid #4e7371;
+  wdith: 100%;
+  margin-left: -60px;
+  margin-right: -60px;
+  font-family: 'bcs_benwoodregular';
+
+}
+
+.title{
+  margin-left: 30px;
+}
+
+
+
+nav ul {
+list-style-type: none;
+display: flex;
+justify-content: center;
+}
+
+nav ul li {
+margin: 0 20px;
+}
+
+nav ul li a {
+color: white;
+  text-decoration: underline;
+font-size: 20px;
+}
+
+nav ul li a:hover {
+background-color: #b9e4b9;
+color: black;
+padding: 5px 10px;
+border-radius: 5px;
+}
+
+
+section {
+margin: 60px 0;
+}
+
+
+.hero {
+text-align: center;
+  padding: 60px 0 30px;
+background-color: #e1f5e1;
+border-radius: 12px;
+  padding-top: 20px;
+
+background {
+  background-color: #e1f5e1;
+}
+
+  body {
+
+  font-family: 'Jost', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 0 60px;
+  line-height: 1.6;
+  }
+
+
+  
